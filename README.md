@@ -31,12 +31,12 @@ Interests: AI, Linux, Machines, Scripting.
 <table width="100%" cellpadding="0" cellspacing="0" border="0">
  <tr>
     <td align="center">
-      <a href="https://github.com/satiricosorridente">
-        <img src="https://github-stats-extended.vercel.app/api?username=satiricosorridente&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=A40000&text_color=E0E0E0&icon_color=A40000" width="90%" />
+      <a href="https://github.com/morganstarkness">
+        <img src="https://github-stats-extended.vercel.app/api?username=morganstarkness&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=A40000&text_color=E0E0E0&icon_color=A40000" width="90%" />
       </a>
       <br>
-      <a href="https://github.com/satiricosorridente">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=satiricosorridente&layout=compact&langs_count=7&hide_border=true&bg_color=0D0D0D&title_color=A40000&text_color=E0E0E0" width="90%" />
+      <a href="https://github.com/morganstarkness">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=morganstarkness&layout=compact&langs_count=7&hide_border=true&bg_color=0D0D0D&title_color=A40000&text_color=E0E0E0" width="90%" />
       </a>
     </td>
     <td width="49%" valign="middle" align="center">
@@ -169,12 +169,12 @@ Interests: AI, Linux, Machines, Scripting.
 
 <h3 align="center">Contribution Graph</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/satiricosorridente/satiricosorridente/output/github-contribution-grid-snake-dark.svg" width="100%">
+  <img src="https://raw.githubusercontent.commorganstarkness/morganstarkness/output/github-contribution-grid-snake-dark.svg" width="100%">
 </p>
 
 <h3 align="center">Visits</h3>
 <p align="center">
-  <img src="https://moe.maymeow.dev/@satiricosorridente?theme=booru-smtg&padding=7&offset=0&align=top&scale=0.7&pixelated=1&darkmode=0" alt="contador de visitas"/>
+  <img src="https://moe.maymeow.dev/@morganstarkness?theme=booru-smtg&padding=7&offset=0&align=top&scale=0.7&pixelated=1&darkmode=0" alt="contador de visitas"/>
 </p>
 
 <img src="assets/borda_top.png" width="100%">
